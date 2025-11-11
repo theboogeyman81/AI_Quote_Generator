@@ -1,13 +1,14 @@
 
 import './App.css'
+import Header from './Header.jsx'
+import QuoteBox from './QuoteBox.jsx' 
 
 function App() {
-  
-
   return (
     <>
     <div className='App'>
-      <h1>AI Quote Generator</h1>
+      <Header/>
+      <QuoteBox/>
     </div>
     </>
   )
